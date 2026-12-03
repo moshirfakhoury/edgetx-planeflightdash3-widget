@@ -1,3 +1,5 @@
+**Now TX16S MK3 Version Available for FltDashP3vh**
+
 **fltDashP3 & fltDashP3v2  — EdgeTX Flight Dashboard Widget**
 
 Both dashboards are a modern telemetry and flight dashboard widgets for EdgeTX 2.11+, designed for radios with larger colour displays such as the Radiomaster TX16S & GX15.
