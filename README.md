@@ -52,6 +52,7 @@ fltDashP3vh builds on the original dashboard while introducing helicopter-specif
 - Optimised around a 480-pixel-wide display
 - Layout uses the widget's available dimensions to accommodate different screen heights
 - Tested on the Radiomaster TX16S MK2, GX15 & TX15
+- fltDashP3vh Radiomaster TX16S MK3 Version
 
 **Installation & Setup**
 - Download the ZIP file
