@@ -1,4 +1,4 @@
-**Now TX16S MK3 Version Available for FltDashP3vh**
+**Now TX16S MK3 Version Available for FltDashP3vh and FltDashP3v2**
 
 **fltDashP3 & fltDashP3v2  — EdgeTX Flight Dashboard Widget**
 
